@@ -1,0 +1,10 @@
+# 1. Ocultar la extensión .php (Mantenemos esto igual)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+# 2. Redirección inteligente (SOLO para GET y archivos reales)
+# Esto evita que las peticiones POST de tus formularios o AJAX se rompan
+RewriteCond %{REQUEST_METHOD} GET
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s([^.]+)\.php [NC]
+RewriteRule ^ %1 [R=301,L]
