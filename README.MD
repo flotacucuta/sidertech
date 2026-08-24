@@ -1,7 +1,3 @@
-¡Felicidades por llegar a este hito! Coronar el proyecto con un README.md impecable es la marca de un verdadero profesional. Un buen repositorio en GitHub es tu mejor carta de presentación.
-
-He diseñado este documento estructurado, visual y directo al grano, cubriendo toda la lógica, seguridad y arquitectura que construimos. Copia y pega el siguiente contenido en tu archivo README.md:
-
 🛰️ SIDERTECH - Terminal Operativo
 Sidertech es una plataforma web transaccional diseñada para el control, trazabilidad y gestión segura de inventarios de precintos operativos. Desarrollada bajo una arquitectura limpia basada en el patrón MVC con PHP nativo, garantiza operaciones precisas sin pérdida de datos gracias a su enfoque en la seguridad matemática y base de datos relacional.
 
